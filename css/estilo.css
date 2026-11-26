@@ -65,7 +65,7 @@ main {
 }
 
 /* --------------------------------------------------------------------------
-   2. Tipografia
+    Tipografia
    -------------------------------------------------------------------------- */
 h1 {
     color: var(--cor-primaria);
@@ -97,7 +97,7 @@ a:hover {
 }
 
 /* --------------------------------------------------------------------------
-   3. Cabeçalho & Barra de Navegação (Navbar)
+    Cabeçalho & Barra de Navegação (Navbar)
    -------------------------------------------------------------------------- */
 header {
     width: 100%;
@@ -185,7 +185,7 @@ header {
 }
 
 /* --------------------------------------------------------------------------
-   4. Containers Genéricos do Portfólio
+    Containers Genéricos do Portfólio
    -------------------------------------------------------------------------- */
 .container-projetos-1,
 .container-projetos-2,
@@ -220,7 +220,7 @@ header {
 }
 
 /* --------------------------------------------------------------------------
-   5. Seção de Serviços Prestados (Home)
+    Seção de Serviços Prestados (Home)
    -------------------------------------------------------------------------- */
 #servicos {
     width: 100%;
@@ -297,7 +297,7 @@ header {
 }
 
 /* --------------------------------------------------------------------------
-   6. Seção de Projetos - Cards em Relevo com Preço e Tooltip Hover
+  Seção de Projetos - Cards em Relevo com Preço e Tooltip Hover
    -------------------------------------------------------------------------- */
 .projetos-grid {
     display: grid;
@@ -382,7 +382,7 @@ header {
 }
 
 .projeto3 {
-    background-image: url("../imagens/Projeto-Preenchumento-Rat.png");
+    background-image: url("../imagens/projeto-benne.jpeg");
     background-size: contain;
     background-color: #040814;
 }
@@ -519,7 +519,7 @@ header {
 }
 
 /* --------------------------------------------------------------------------
-   7. Seção de Contatos
+    Seção de Contatos
    -------------------------------------------------------------------------- */
 .contatos,
 .contatos-lista {
@@ -609,7 +609,7 @@ header {
 }
 
 /* --------------------------------------------------------------------------
-   8. Página: Quem Sou
+   Página: Quem Sou
    -------------------------------------------------------------------------- */
 #conteudo-quem-sou {
     text-align: left;
@@ -664,7 +664,7 @@ header {
 }
 
 /* --------------------------------------------------------------------------
-   9. Página: Meu Currículo
+    Página: Meu Currículo
    -------------------------------------------------------------------------- */
 .curriculo {
     text-align: left;
@@ -748,7 +748,7 @@ header {
 }
 
 /* --------------------------------------------------------------------------
-   10. Página: Formulário de Contato
+    Página: Formulário de Contato
    -------------------------------------------------------------------------- */
 .formulario-contato {
     display: flex;
@@ -816,7 +816,7 @@ header {
 }
 
 /* --------------------------------------------------------------------------
-   11. Rodapé
+    Rodapé
    -------------------------------------------------------------------------- */
 #rodape {
     width: 100%;
@@ -837,7 +837,7 @@ header {
 }
 
 /* --------------------------------------------------------------------------
-   12. Responsividade (Media Queries)
+    Responsividade (Media Queries)
    -------------------------------------------------------------------------- */
 
 /* Dispositivos Touch sem Hover (mostra detalhe de preço sempre visível) */
